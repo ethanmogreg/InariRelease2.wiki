@@ -13,9 +13,10 @@ Inari is a 2D hack-and-slash platformer created as a capstone project by student
 We intend to have shops in the game that the player can use to buy items, but before that the player needs an inventory to actually store items in the first place. In the video there's rice balls placed on the ground just to show how the inventory works. The player can now store food items for when they need to heal instead of hoping to come across some in the level, which doesn't work as well since if they're already full health, they're useless to the player. Here's a look at the main method in the PlayerInventory script, though there's multiple otherscripts to have it working:
 
 ## Player Leveling System
+
 [![Video][1]][2]
 
-[1]:https://user-images.githubusercontent.com/72125709/203908176-66fcf6a5-599f-48a3-b5ee-1c4fc737ff88.png
+[1]:https://user-images.githubusercontent.com/72125709/203908250-f4d922db-bbbd-433c-a72c-edf2c327e01b.png
 
 [2]:https://user-images.githubusercontent.com/72125709/203907990-70072948-88ff-4431-b313-2ae65fa6a2d2.mp4
 
