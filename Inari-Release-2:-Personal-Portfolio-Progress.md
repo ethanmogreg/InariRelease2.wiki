@@ -4,7 +4,7 @@ Inari is a 2D hack-and-slash platformer created as a capstone project by student
 
 ## Player Inventory
 
-### ![InventoryPlay](https://user-images.githubusercontent.com/72125709/203905657-8dab9b20-6ab6-45e1-bf94-a332b547bffe.png)[Player's Inventory (video)](https://user-images.githubusercontent.com/72125709/203905429-f3335670-1ff0-4e04-a12b-650718960068.mp4)
+### ![InventoryPlay](https://user-images.githubusercontent.com/72125709/203905657-8dab9b20-6ab6-45e1-bf94-a332b547bffe.png)(https://user-images.githubusercontent.com/72125709/203905429-f3335670-1ff0-4e04-a12b-650718960068.mp4)
 
 Initially the game was designed to be a beat 'em up, so I wrote a script to replicate enemy behavior in that genre. The game I was basing it off the most is [Fight'N Rage](https://store.steampowered.com/app/674520/FightN_Rage/), I noticed enemies in the game generally stay still until the player goes within a certain distance of them, which they then follow the player. 
 
