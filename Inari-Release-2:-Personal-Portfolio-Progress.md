@@ -15,7 +15,7 @@ We intend to have shops in the game that the player can use to buy items, but be
 ## Player Leveling System
 [![Video][1]][2]
 
-[1]:https://user-images.githubusercontent.com/72125709/203908015-185a7bfc-87ba-4de2-8cbd-01966eb2044d.png
+[1]:https://user-images.githubusercontent.com/72125709/203908130-a7cdae52-305d-4e9a-84a7-281a9b89967a.png
 
 [2]:https://user-images.githubusercontent.com/72125709/203907990-70072948-88ff-4431-b313-2ae65fa6a2d2.mp4
 
