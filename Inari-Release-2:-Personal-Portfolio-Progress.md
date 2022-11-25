@@ -14,10 +14,10 @@ We intend to have shops in the game that the player can use to buy items, but be
 
 ## Player Leveling System
 
-[![Video][1]][2]
+[![Video][3]][4]
 
-[1]:https://user-images.githubusercontent.com/72125709/203908250-f4d922db-bbbd-433c-a72c-edf2c327e01b.png
+[3]:https://user-images.githubusercontent.com/72125709/203908250-f4d922db-bbbd-433c-a72c-edf2c327e01b.png
 
-[2]:https://user-images.githubusercontent.com/72125709/203907990-70072948-88ff-4431-b313-2ae65fa6a2d2.mp4
+[4]:https://user-images.githubusercontent.com/72125709/203907990-70072948-88ff-4431-b313-2ae65fa6a2d2.mp4
 
 Right now the implementation is rather clunky since they have to navigate to their inventory menu to use the item, which takes the player out of the game whenever they need to heal. To fix this, my next step will be having it so they can select an item to a quick slot which can be seen in the game view, and they can use the item when they need with the press of a button without having to navigate to the inventory screen.
