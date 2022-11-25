@@ -10,4 +10,5 @@ Inari is a 2D hack-and-slash platformer created as a capstone project by student
 
 [2]:https://user-images.githubusercontent.com/72125709/203905429-f3335670-1ff0-4e04-a12b-650718960068.mp4
 
-We intend to have shops in the game that the player can use to buy items, but before that the player needs an inventory to actually store items in the first place.
+We intend to have shops in the game that the player can use to buy items, but before that the player needs an inventory to actually store items in the first place. In the video there's rice balls placed on the ground just to show how the inventory works. The player can now store food items for when they need to heal instead of hoping to come across some in the level, which doesn't work as well since if they're already full health, they're useless to the player. Here's a look at the main method in the PlayerInventory script, though there's multiple scripts to have it working:
+![image](https://user-images.githubusercontent.com/72125709/203906527-f3e4ff5f-3a0b-4f96-851c-d8011df653f3.png)
