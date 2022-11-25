@@ -1,6 +1,6 @@
 # Overview
 
-Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. The repo can be found [here.](https://github.com/karenspriggs/INARI) The game is also playable on [Itch](https://bentocat.itch.io/inari). My role for the project is game design and programming, and this release I worked on adding the player leveling system, inventory and making changes to the player's physics.
+Inari is a 2D hack-and-slash platformer created as a capstone project by students at Columbia College Chicago. The repo can be found [here.](https://github.com/karenspriggs/INARI) The game is also playable on [Itch](https://bentocat.itch.io/inari). My role for the project is game design and programming, and this release I worked on adding the player leveling system and inventory.
 
 ## Player Inventory
 
@@ -15,6 +15,7 @@ We intend to have shops in the game that the player can use to buy items, but be
 ![image](https://user-images.githubusercontent.com/72125709/203908373-fbcb9341-ded8-4503-8d6e-b2bd67357379.png)
 
 Currently the implementation is rather clunky since they have to navigate to their inventory menu to use the item, which takes the player out of the game whenever they need to heal. To fix this, my next step will be having it so they can select an item to a quick slot which can be seen in the game view, and they can use the item when they need with the press of a button without having to navigate to the inventory screen.
+
 ## Player Leveling System
 
 [![Video][3]][4]
